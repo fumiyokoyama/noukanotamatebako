@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#6f432e" />
+    <title>農家の玉手箱「不調タイプ診断」</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__inner">
+        <p class="eyebrow">農家の玉手箱</p>
+        <h1>不調タイプ診断</h1>
+        <p class="lead">
+          気になる項目にチェックを入れるだけで、今の体調傾向をセルフチェックできます。
+        </p>
+        <div class="hero__chips" aria-label="診断の特徴">
+          <span>約2分</span>
+          <span>保存OK</span>
+          <span>スマホ診断</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="app">
+      <section class="panel intro" id="intro">
+        <div>
+          <h2>診断をはじめる</h2>
+          <p>
+            お料理をお待ちの間に、当てはまる症状を選んでください。チェック数が一番多いタイプを結果として表示します。
+          </p>
+        </div>
+        <label class="name-field">
+          <span>お名前・ニックネーム（任意）</span>
+          <input id="customerName" type="text" autocomplete="name" placeholder="例：井関" />
+        </label>
+      </section>
+
+      <section class="progress-panel" aria-live="polite">
+        <div>
+          <span id="checkedCount">0</span> 個チェック中
+        </div>
+        <button class="link-button" type="button" id="resetTop">最初からやり直す</button>
+      </section>
+
+      <form id="diagnosisForm" class="diagnosis" autocomplete="off"></form>
+
+      <section class="actions" aria-label="診断操作">
+        <button class="primary" type="button" id="showResult">結果を見る</button>
+        <button class="secondary" type="button" id="resetBottom">チェックを消す</button>
+      </section>
+
+      <section class="result" id="result" hidden>
+        <div class="result-card" id="resultCard">
+          <div class="result__headline">
+            <p class="eyebrow">診断結果</p>
+            <h2 id="resultTitle">あなたの不調タイプ</h2>
+            <p id="resultSummary"></p>
+          </div>
+
+          <div class="top-types" id="topTypes"></div>
+          <div class="scoreboard" id="scoreboard"></div>
+
+          <div class="result__note">
+            <h3>結果について</h3>
+            <p>
+              この診断は、現在の体調傾向を知るためのセルフチェックです。気になる症状が強い場合や長く続く場合は、医療機関など専門家へご相談ください。
+            </p>
+          </div>
+        </div>
+
+        <div class="result__actions">
+          <button class="primary" type="button" id="saveImage">結果を画像で保存</button>
+          <button class="secondary" type="button" id="copyResult">結果をコピー</button>
+          <button class="secondary" type="button" id="printResult">印刷する</button>
+        </div>
+        <div class="image-preview" id="imagePreview" hidden>
+          <p>画像が表示されたら、スマホでは共有メニューまたは長押しで保存できます。</p>
+          <img id="resultImage" alt="不調タイプ診断の結果画像" />
+          <a id="downloadImage" download="不調タイプ診断結果.png">画像をダウンロード</a>
+        </div>
+        <p class="copy-status" id="copyStatus" role="status"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>農家の玉手箱「不調タイプ診断」</p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
