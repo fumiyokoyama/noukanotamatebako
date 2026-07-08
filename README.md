@@ -15,10 +15,10 @@
 
 ローカル確認だけなら、同じWi-Fi内のスマホからパソコンのURLへアクセスする方法でも確認できます。
 
-今回のWeb確認用URLは `https://mixed-tramadol-countries-division.trycloudflare.com` です。
-Web確認用QR画像は `qr-web-test.png` です。
+本番公開URLは `https://fumiyokoyama.github.io/noukanotamatebako/` です。
+本番URL用QR画像は `qr-github-pages.png` です。
 
-本番で使うときは、公開URLが決まってからQRを作り直してください。確認用URLは、このパソコン側の公開セッションが動いている間だけ使えます。
+このURLはGitHub Pagesで公開しているため、一時公開URLより安定して使えます。
 
 ## 注意
 
